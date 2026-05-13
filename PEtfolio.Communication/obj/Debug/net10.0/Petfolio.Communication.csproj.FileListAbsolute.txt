@@ -1,0 +1,11 @@
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\bin\Debug\net10.0\Petfolio.Communication.deps.json
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\bin\Debug\net10.0\Petfolio.Communication.dll
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\bin\Debug\net10.0\Petfolio.Communication.pdb
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\obj\Debug\net10.0\Petfolio.Communication.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\obj\Debug\net10.0\Petfolio.Communication.AssemblyInfoInputs.cache
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\obj\Debug\net10.0\Petfolio.Communication.AssemblyInfo.cs
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\obj\Debug\net10.0\Petfolio.Communication.csproj.CoreCompileInputs.cache
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\obj\Debug\net10.0\Petfolio.Communication.dll
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\obj\Debug\net10.0\refint\Petfolio.Communication.dll
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\obj\Debug\net10.0\Petfolio.Communication.pdb
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.communication\obj\Debug\net10.0\ref\Petfolio.Communication.dll

@@ -1,0 +1,15 @@
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\bin\Debug\net10.0\PEtfolio.Application.deps.json
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\bin\Debug\net10.0\PEtfolio.Application.dll
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\bin\Debug\net10.0\PEtfolio.Application.pdb
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\bin\Debug\net10.0\Petfolio.Communication.dll
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\bin\Debug\net10.0\Petfolio.Communication.pdb
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\PEtfolio.Application.csproj.AssemblyReference.cache
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\PEtfolio.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\PEtfolio.Application.AssemblyInfoInputs.cache
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\PEtfolio.Application.AssemblyInfo.cs
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\PEtfolio.Application.csproj.CoreCompileInputs.cache
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\PEtfolio.Application.dll
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\refint\PEtfolio.Application.dll
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\PEtfolio.Application.pdb
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\ref\PEtfolio.Application.dll
+C:\Users\andre.junior\OneDrive - vvssistemas.com.br\Vscode\PetFolio\Petfolio.Application\obj\Debug\net10.0\Petfolio.32F76676.Up2Date
